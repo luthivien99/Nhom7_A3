@@ -1,9 +1,9 @@
 
 Chủ đề 17: Bảo hiểm (mô phỏng): tính phí và bồi thường 
 * Mô tả bài toán: Công ty bảo hiểm giả định bán bảo hiểm nhân thọ, sức khỏe, sức khỏe cao cấp và xe cơ giới. Phí được tính từ hồ sơ rủi 
-*ro theo công thức chọn được: theo tuổi, theo mức rủi ro nghề nghiệp, hoặc theo thời hạn. Khi xảy ra sự kiện, khách nộp yêu cầu bồi thường; 
-*hệ thống kiểm tra điều kiện (hợp đồng còn hiệu lực, loại sự kiện được bảo hiểm) rồi tính số tiền bồi thường tối đa theo hạn mức. 
-*Yêu cầu khai báo lớp: - - 
+ro theo công thức chọn được: theo tuổi, theo mức rủi ro nghề nghiệp, hoặc theo thời hạn. Khi xảy ra sự kiện, khách nộp yêu cầu bồi thường; 
+hệ thống kiểm tra điều kiện (hợp đồng còn hiệu lực, loại sự kiện được bảo hiểm) rồi tính số tiền bồi thường tối đa theo hạn mức. 
+Yêu cầu khai báo lớp: - - 
 - HopDongBaoHiem (TT) → BaoHiemNhanTho → BaoHiemSucKhoe → BaoHiemSucKhoeCaoCap; nhánh BaoHiemXeCoGioi. 
 - CongThucPhi (TT) (Strategy); YeuCauBoiThuong, KhachHang, CongTyBaoHiem, HopDongFactory.
 - Kế thừa và đa hình: tinhPhi(), mucBoiThuongToiDa(), kiemTraDieuKien(...) ảo. 
@@ -26,12 +26,12 @@ Công việc cụ thể: Phân tích thông tin khách hàng, hợp đồng; xâ
 #include <sstream>
 #include <iomanip>
 #include <cctype>
-
+'''
+'''cpp
 using namespace std;
+'''
 
-
-// 1. LOP KHACH HANG
-
+'''cpp
 class KhachHang {
 private:
     string maKH;
@@ -51,7 +51,7 @@ public:
         tuoi = t;
         ngheNghiep = nn; 
     }
-
+'''
     string getMaKH() const {
         return maKH;
     }
