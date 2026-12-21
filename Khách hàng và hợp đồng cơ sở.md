@@ -38,7 +38,7 @@ Công việc cụ thể: Phân tích thông tin khách hàng, hợp đồng; xâ
    - int tuoi;
    - string ngheNghiep;
 
--public:
+- public:
    - KhachHang(string ma, string ten, string sdt,
              - string dc, int t, string nn) {
        - maKH = ma;
