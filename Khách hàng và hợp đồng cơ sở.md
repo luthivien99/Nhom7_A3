@@ -299,12 +299,12 @@ Công việc cụ thể: Phân tích thông tin khách hàng, hợp đồng; xâ
 };
 
 
--class BaoHiemNhanTho : public HopDongBaoHiem {
--public:
-    -BaoHiemNhanTho(string maHD, string maKH,
-                   -string ngayBD, string ngayKT,
-                   -double soTien, double hanMuc)
-        -: HopDongBaoHiem(maHD, maKH, ngayBD,
+- class BaoHiemNhanTho : public HopDongBaoHiem {
+- public:
+    - BaoHiemNhanTho(string maHD, string maKH,
+                   - string ngayBD, string ngayKT,
+                   - double soTien, double hanMuc)
+        - : HopDongBaoHiem(maHD, maKH, ngayBD,
                         - ngayKT, soTien, hanMuc) {
     }
 
@@ -334,18 +334,16 @@ Công việc cụ thể: Phân tích thông tin khách hàng, hợp đồng; xâ
 };
 
 
-// 4. LOP QUAN LY HOP DONG
+- class QuanLyHopDong {
+- private:
+    - vector<KhachHang> danhSachKhachHang;
+    - vector<HopDongBaoHiem*> danhSachHopDong;
 
-class QuanLyHopDong {
-private:
-    vector<KhachHang> danhSachKhachHang;
-    vector<HopDongBaoHiem*> danhSachHopDong;
-
-public:
-    ~QuanLyHopDong() {
-        int i;
-        for (i = 0; i < (int)danhSachHopDong.size(); i++) {
-            delete danhSachHopDong[i];
+- public:
+  - ~QuanLyHopDong() {
+        - int i;
+        - for (i = 0; i < (int)danhSachHopDong.size(); i++) {
+          - delete danhSachHopDong[i];
         }
     }
 
@@ -596,7 +594,6 @@ double nhapSoThuc(string thongBao) {
 }
 
 
-// 6. CHUC NANG THEM KHACH HANG
 
 void chucNangThemKhachHang(QuanLyHopDong &ql) {
     cout << "\n===== THEM NHIEU KHACH HANG =====\n";
@@ -637,7 +634,6 @@ void chucNangThemKhachHang(QuanLyHopDong &ql) {
     }
 }
 
-// 7. CHUC NANG LAP HOP DONG
 
 void chucNangLapHopDong(QuanLyHopDong &ql) {
     cout << "\n===== LAP HOP DONG =====\n";
