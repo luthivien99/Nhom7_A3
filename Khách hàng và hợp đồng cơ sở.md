@@ -1,25 +1,25 @@
+
 Chủ đề 17: Bảo hiểm (mô phỏng): tính phí và bồi thường 
-Mô tả bài toán: Công ty bảo hiểm giả định bán bảo hiểm nhân thọ, sức khỏe, sức khỏe cao cấp và xe cơ giới. Phí được tính từ hồ sơ rủi 
-ro theo công thức chọn được: theo tuổi, theo mức rủi ro nghề nghiệp, hoặc theo thời hạn. Khi xảy ra sự kiện, khách nộp yêu cầu bồi thường; 
-hệ thống kiểm tra điều kiện (hợp đồng còn hiệu lực, loại sự kiện được bảo hiểm) rồi tính số tiền bồi thường tối đa theo hạn mức. 
-Yêu cầu khai báo lớp: - - 
-HopDongBaoHiem (TT) → BaoHiemNhanTho → BaoHiemSucKhoe → BaoHiemSucKhoeCaoCap; nhánh BaoHiemXeCoGioi. 
-CongThucPhi (TT) (Strategy); YeuCauBoiThuong, KhachHang, CongTyBaoHiem, HopDongFactory. 
-Kế thừa và đa hình: tinhPhi(), mucBoiThuongToiDa(), kiemTraDieuKien(...) ảo. 
-Chương trình phải có menu dạng lặp lại cho đến khi người dùng chọn thoát: - 
-Hiển thị danh sách đánh số, người dùng nhập số để chọn; có mục 0. Thoát. - - - 
-Kiểm tra dữ liệu nhập: nhập chữ vào chỗ số, nhập ngoài phạm vi, nhập rỗng đều không làm chương trình dừng hoặc lặp vô hạn 
-(dùng cin.fail(), cin.clear(), cin.ignore() hoặc đọc dòng bằng getline rồi chuyển đổi). 
-Mỗi lựa chọn được tách thành một hàm riêng; không viết toàn bộ logic trong main. 
-Lỗi nghiệp vụ được báo bằng thông điệp rõ ràng; chương trình quay lại menu. 
-Menu chức năng: Lập hợp đồng; Chọn công thức tính phí; Nộp yêu cầu bồi thường; Xét duyệt; Tra cứu hợp đồng; Thống kê phí thu, tiền 
+* Mô tả bài toán: Công ty bảo hiểm giả định bán bảo hiểm nhân thọ, sức khỏe, sức khỏe cao cấp và xe cơ giới. Phí được tính từ hồ sơ rủi 
+*ro theo công thức chọn được: theo tuổi, theo mức rủi ro nghề nghiệp, hoặc theo thời hạn. Khi xảy ra sự kiện, khách nộp yêu cầu bồi thường; 
+*hệ thống kiểm tra điều kiện (hợp đồng còn hiệu lực, loại sự kiện được bảo hiểm) rồi tính số tiền bồi thường tối đa theo hạn mức. 
+*Yêu cầu khai báo lớp: - - 
+- HopDongBaoHiem (TT) → BaoHiemNhanTho → BaoHiemSucKhoe → BaoHiemSucKhoeCaoCap; nhánh BaoHiemXeCoGioi. 
+- CongThucPhi (TT) (Strategy); YeuCauBoiThuong, KhachHang, CongTyBaoHiem, HopDongFactory.
+- Kế thừa và đa hình: tinhPhi(), mucBoiThuongToiDa(), kiemTraDieuKien(...) ảo. 
+* Chương trình phải có menu dạng lặp lại cho đến khi người dùng chọn thoát:
+- Hiển thị danh sách đánh số, người dùng nhập số để chọn; có mục 0. Thoát. - - - 
+- Kiểm tra dữ liệu nhập: nhập chữ vào chỗ số, nhập ngoài phạm vi, nhập rỗng đều không làm chương trình dừng hoặc lặp vô hạn  (dùng cin.fail(), cin.clear(), cin.ignore() hoặc đọc dòng bằng getline rồi chuyển đổi). 
+- Mỗi lựa chọn được tách thành một hàm riêng; không viết toàn bộ logic trong main. 
+- Lỗi nghiệp vụ được báo bằng thông điệp rõ ràng; chương trình quay lại menu. 
+* Menu chức năng: Lập hợp đồng; Chọn công thức tính phí; Nộp yêu cầu bồi thường; Xét duyệt; Tra cứu hợp đồng; Thống kê phí thu, tiền 
 chi. 
-Lưu ý: Đây là mô phỏng học tập, không phải tư vấn bảo hiểm. Mọi hệ số do nhóm tự đặt và ghi rõ trong tài liệu.
+* Lưu ý: Đây là mô phỏng học tập, không phải tư vấn bảo hiểm. Mọi hệ số do nhóm tự đặt và ghi rõ trong tài liệu.
 
 Nội dung của thành viên 1: Khách hàng và hợp đồng cơ sở
 Công việc cụ thể: Phân tích thông tin khách hàng, hợp đồng; xây dựng KhachHang và HopDongBaoHiem; khai báo thuộc tính chung, hàm thuần ảo; lập hợp đồng; kiểm tra dữ liệu và mã trùng.
 
-
+'''cppp
 #include <iostream>
 #include <string>
 #include <vector>
@@ -717,3 +717,4 @@ int main() {
 
     return 0;
 }
+'''
