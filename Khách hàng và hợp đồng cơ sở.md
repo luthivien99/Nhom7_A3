@@ -29,26 +29,26 @@ Công việc cụ thể: Phân tích thông tin khách hàng, hợp đồng; xâ
 
 - using namespace std;
 
-class KhachHang {
-private:
-    string maKH;
-    string hoTen;
-    string soDienThoai;
-    string diaChi;
-    int tuoi;
-    string ngheNghiep;
+- class KhachHang {
+- private:
+   - string maKH;
+   - string hoTen;
+   - string soDienThoai;
+   - string diaChi;
+   - int tuoi;
+   - string ngheNghiep;
 
-public:
-    KhachHang(string ma, string ten, string sdt,
-              string dc, int t, string nn) {
-        maKH = ma;
-        hoTen = ten;
-        soDienThoai = sdt;
-        diaChi = dc;
-        tuoi = t;
-        ngheNghiep = nn; 
+-public:
+   - KhachHang(string ma, string ten, string sdt,
+             - string dc, int t, string nn) {
+       - maKH = ma;
+       - hoTen = ten;
+       - soDienThoai = sdt;
+       - diaChi = dc;
+       - tuoi = t;
+       - ngheNghiep = nn; 
     }
-'''
+
     string getMaKH() const {
         return maKH;
     }
@@ -114,25 +114,24 @@ public:
 };
 
 
-// 2. LOP HOP DONG BAO HIEM TRUU TUONG
 
-class HopDongBaoHiem {
-protected:
-    string maHopDong;
-    string maKhachHang;
-    string ngayBatDau;
-    string ngayKetThuc;
+-class HopDongBaoHiem {
+-protected:
+    -string maHopDong;
+    -string maKhachHang;
+    -string ngayBatDau;
+    -string ngayKetThuc;
 
-    double soTienBaoHiem;
-    double phiBaoHiem;
-    double hanMucBoiThuong;
+    -double soTienBaoHiem;
+    -double phiBaoHiem;
+    -double hanMucBoiThuong;
 
-    bool trangThai;
+    -bool trangThai;
 
-public:
-    HopDongBaoHiem(string maHD, string maKH,
-                   string ngayBD, string ngayKT,
-                   double soTien, double hanMuc) {
+-public:
+    -HopDongBaoHiem(string maHD, string maKH,
+                   -string ngayBD, string ngayKT,
+                   -double soTien, double hanMuc) {
 
         maHopDong = maHD;
         maKhachHang = maKH;
@@ -300,15 +299,13 @@ public:
 };
 
 
-// 3. LOP BAO HIEM NHAN THO MINH HOA
-
-class BaoHiemNhanTho : public HopDongBaoHiem {
-public:
-    BaoHiemNhanTho(string maHD, string maKH,
-                   string ngayBD, string ngayKT,
-                   double soTien, double hanMuc)
-        : HopDongBaoHiem(maHD, maKH, ngayBD,
-                         ngayKT, soTien, hanMuc) {
+-class BaoHiemNhanTho : public HopDongBaoHiem {
+-public:
+    -BaoHiemNhanTho(string maHD, string maKH,
+                   -string ngayBD, string ngayKT,
+                   -double soTien, double hanMuc)
+        -: HopDongBaoHiem(maHD, maKH, ngayBD,
+                        - ngayKT, soTien, hanMuc) {
     }
 
     double tinhPhi() {
