@@ -19,19 +19,16 @@ chi.
 Nội dung của thành viên 1: Khách hàng và hợp đồng cơ sở
 Công việc cụ thể: Phân tích thông tin khách hàng, hợp đồng; xây dựng KhachHang và HopDongBaoHiem; khai báo thuộc tính chung, hàm thuần ảo; lập hợp đồng; kiểm tra dữ liệu và mã trùng.
 
-'''cppp
-#include <iostream>
-#include <string>
-#include <vector>
-#include <sstream>
-#include <iomanip>
-#include <cctype>
-'''
-'''cpp
-using namespace std;
-'''
 
-'''cpp
+- #include <iostream>
+- #include <string>
+- #include <vector>
+- #include <sstream>
+- #include <iomanip>
+- #include <cctype>
+
+- using namespace std;
+
 class KhachHang {
 private:
     string maKH;
