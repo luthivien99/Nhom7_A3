@@ -102,16 +102,16 @@ Công việc cụ thể: Phân tích thông tin khách hàng, hợp đồng; xâ
         return true;
     }
 
-    void hienThi() const {
-        cout << "\nMa khach hang: " << maKH;
-        cout << "\nHo ten: " << hoTen;
-        cout << "\nSo dien thoai: " << soDienThoai;
-        cout << "\nDia chi: " << diaChi;
-        cout << "\nTuoi: " << tuoi ;
-        cout << "\nNghe Nghiep: " << ngheNghiep << endl;
+    - void hienThi() const {
+        - cout << "\nMa khach hang: " << maKH;
+        - cout << "\nHo ten: " << hoTen;
+        - cout << "\nSo dien thoai: " << soDienThoai;
+        - cout << "\nDia chi: " << diaChi;
+        - cout << "\nTuoi: " << tuoi ;
+        - cout << "\nNghe Nghiep: " << ngheNghiep << endl;
         
-    }
-};
+    - }
+- };
 
 
 
@@ -128,21 +128,21 @@ Công việc cụ thể: Phân tích thông tin khách hàng, hợp đồng; xâ
 
     -bool trangThai;
 
--public:
-    -HopDongBaoHiem(string maHD, string maKH,
-                   -string ngayBD, string ngayKT,
-                   -double soTien, double hanMuc) {
+- public:
+    - HopDongBaoHiem(string maHD, string maKH,
+                   - string ngayBD, string ngayKT,
+                   - double soTien, double hanMuc) {
 
-        maHopDong = maHD;
-        maKhachHang = maKH;
-        ngayBatDau = ngayBD;
-        ngayKetThuc = ngayKT;
-        soTienBaoHiem = soTien;
-        hanMucBoiThuong = hanMuc;
+        - maHopDong = maHD;
+        - maKhachHang = maKH;
+        - ngayBatDau = ngayBD;
+        - ngayKetThuc = ngayKT;
+        - soTienBaoHiem = soTien;
+        - hanMucBoiThuong = hanMuc;
 
-        phiBaoHiem = 0;
-        trangThai = true;
-    }
+        - phiBaoHiem = 0;
+        - trangThai = true;
+    - }
 
     virtual ~HopDongBaoHiem() {
     }
